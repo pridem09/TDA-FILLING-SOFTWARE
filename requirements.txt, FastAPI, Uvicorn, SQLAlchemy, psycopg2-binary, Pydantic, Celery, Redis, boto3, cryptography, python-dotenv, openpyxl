@@ -1,0 +1,1 @@
+FastAPI, Uvicorn, SQLAlchemy, psycopg2-binary, Pydantic, Celery, Redis, boto3, cryptography, python-dotenv, openpyxl
